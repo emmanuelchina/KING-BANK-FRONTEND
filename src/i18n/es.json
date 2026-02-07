@@ -1,0 +1,78 @@
+{
+  "nav": { 
+    "login": "Iniciar Sesión", 
+    "register": "Registrarse" 
+  },
+  "landing": {
+    "title": "Banca Digital Segura",
+    "subtitle": "Depósitos instantáneos. Panel en tiempo real. Tu dinero, protegido 24/7.",
+    "cta": "Comenzar Banca"
+  },
+  "features": {
+    "secure": { 
+      "title": "Seguro", 
+      "desc": "Seguridad de nivel bancario con proceso de aprobación manual." 
+    },
+    "instant": { 
+      "title": "Inmediato", 
+      "desc": "Depósitos procesados al instante, aprobados en horas." 
+    },
+    "transparent": { 
+      "title": "Transparente", 
+      "desc": "Panel en tiempo real muestra el estado de cada transacción." 
+    }
+  },
+  "privacy": {
+    "title": "Política de Privacidad",
+    "intro": "Kings Bank respeta tu privacidad y se compromete a proteger tu información personal. Esta política explica cómo se recopilan, utilizan y protegen los datos.",
+    "infoCollectTitle": "Información que Recopilamos",
+    "infoCollectText": "Podemos recopilar datos personales como nombre, dirección de correo electrónico e información de actividad de la cuenta cuando uses nuestros servicios.",
+    "infoUseTitle": "Cómo se Utiliza la Información",
+    "infoUseText": "La información se utiliza para operar la plataforma, verificar cuentas, procesar transacciones, mejorar servicios y mantener la seguridad.",
+    "dataProtectionTitle": "Protección de Datos",
+    "dataProtectionText": "Aplicamos medidas de protección estándar de la industria para salvaguardar los datos personales contra acceso, divulgación o uso no autorizado.",
+    "dataSharingTitle": "Compartir Datos",
+    "dataSharingText": "Kings Bank no vende datos personales. La información solo se comparte cuando es necesario para operar los servicios, cumplir con obligaciones legales o proteger la integridad de la plataforma.",
+    "userResponsibilityTitle": "Tus Responsabilidades",
+    "userResponsibilityText": "Los usuarios son responsables de garantizar que su información de cuenta sea precisa y de proteger sus credenciales de inicio de sesión.",
+    "updates": "Esta Política de Privacidad puede actualizarse periódicamente para reflejar cambios en nuestras prácticas."
+  },
+  "terms": {
+    "title": "Términos y Condiciones",
+    "intro": "Estos Términos y Condiciones rigen el acceso y uso de Kings Bank y sus servicios digitales. Al usar esta plataforma, aceptas cumplir con estos términos.",
+    "useOfServicesTitle": "Uso de los Servicios",
+    "useOfServicesText": "Kings Bank proporciona herramientas financieras digitales para la gestión de cuentas, depósitos y seguimiento de transacciones. Los servicios están destinados únicamente a uso legal. El mal uso puede resultar en la suspensión o terminación de la cuenta.",
+    "accountResponsibilityTitle": "Responsabilidad de la Cuenta",
+    "accountResponsibilityText": "Eres responsable de mantener la confidencialidad de tus credenciales de inicio de sesión y de toda actividad que ocurra bajo tu cuenta.",
+    "transactionsTitle": "Transacciones",
+    "transactionsText": "Las transacciones pueden estar sujetas a verificación, revisión o aprobación. Kings Bank se reserva el derecho de retrasar o rechazar transacciones cuando sea necesario para mantener la seguridad e integridad de la plataforma.",
+    "serviceAvailabilityTitle": "Disponibilidad del Servicio",
+    "serviceAvailabilityText": "Los servicios se proporcionan 'tal cual está disponible'. Kings Bank no garantiza acceso ininterrumpido y puede modificar o suspender los servicios en cualquier momento.",
+    "liabilityTitle": "Limitación de Responsabilidad",
+    "liabilityText": "Kings Bank no es responsable de pérdidas indirectas o consecuentes derivadas del uso o imposibilidad de uso de la plataforma, salvo lo requerido por la ley aplicable.",
+    "updates": "Estos términos pueden actualizarse periódicamente. El uso continuado de la plataforma constituye la aceptación de los términos actualizados."
+  },
+  "security": {
+    "title": "Seguridad en Kings Bank",
+    "intro": "Proteger tus datos y fondos es nuestra máxima prioridad. Kings Bank está construido con fuertes salvaguardas, controles de acceso cuidadosos y prácticas de seguridad transparentes.",
+    "dataProtectionTitle": "Protección de Datos",
+    "dataProtectionText": "Toda la información sensible está protegida mediante cifrado estándar de la industria. El acceso a los datos de los usuarios está estrictamente controlado y limitado únicamente a sistemas autorizados.",
+    "accountMonitoringTitle": "Monitoreo de Cuentas",
+    "accountMonitoringText": "La actividad de las cuentas se monitorea continuamente para detectar comportamientos inusuales. Las transacciones pueden revisarse manualmente para prevenir acceso o uso no autorizado.",
+    "secureInfraTitle": "Infraestructura Segura",
+    "secureInfraText": "Kings Bank opera sobre infraestructura de servidores segura con actualizaciones regulares, monitoreo y protecciones a nivel de sistema.",
+    "controlledTxTitle": "Transacciones Controladas",
+    "controlledTxText": "Ciertas acciones pueden requerir verificación o aprobación adicional. Esto asegura que las transacciones sean intencionales y debidamente autorizadas.",
+    "commitmentTitle": "Nuestro Compromiso",
+    "commitmentText": "Las prácticas de seguridad en Kings Bank se revisan e mejoran continuamente. Aunque ninguna plataforma digital puede garantizar protección absoluta, estamos comprometidos a mantener un entorno seguro y confiable para nuestros usuarios.",
+    "userResponsibility": "Se insta a los usuarios a proteger sus credenciales de inicio de sesión y reportar inmediatamente cualquier actividad sospechosa.",
+    "allRights": "Todos los derechos reservados."
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "security": "Seguridad",
+    "terms": "Términos y Condiciones",
+    "privacy": "Política de Privacidad",
+    "home": "Inicio"
+  }
+}

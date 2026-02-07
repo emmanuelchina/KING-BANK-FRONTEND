@@ -1,0 +1,78 @@
+{
+  "nav": { 
+    "login": "登录", 
+    "register": "注册" 
+  },
+  "landing": {
+    "title": "安全数字银行",
+    "subtitle": "即时存款。实时仪表板。您的资金，24/7全天保护。",
+    "cta": "开始银行服务"
+  },
+  "features": {
+    "secure": { 
+      "title": "安全", 
+      "desc": "银行级安全，带手动审批流程。" 
+    },
+    "instant": { 
+      "title": "即时", 
+      "desc": "存款立即处理，几小时内审批通过。" 
+    },
+    "transparent": { 
+      "title": "透明", 
+      "desc": "实时仪表板显示每笔交易状态。" 
+    }
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "intro": "Kings Bank尊重您的隐私，并致力于保护您的个人信息。本政策解释了数据的收集、使用和保护方式。",
+    "infoCollectTitle": "我们收集的信息",
+    "infoCollectText": "当您使用我们的服务时，我们可能会收集姓名、电子邮件地址和账户活动信息等个人信息。",
+    "infoUseTitle": "信息的用途",
+    "infoUseText": "信息用于运营平台、验证账户、处理交易、改进服务和维护安全。",
+    "dataProtectionTitle": "数据保护",
+    "dataProtectionText": "我们采用行业标准的安全措施，保护个人信息免受未经授权的访问、披露或滥用。",
+    "dataSharingTitle": "数据共享",
+    "dataSharingText": "Kings Bank不出售个人信息。仅在运营服务、遵守法律义务或保护平台完整性所需时才共享信息。",
+    "userResponsibilityTitle": "您的责任",
+    "userResponsibilityText": "用户有责任确保账户信息准确并保护登录凭证。",
+    "updates": "本隐私政策可能会不时更新，以反映我们做法的变化。"
+  },
+  "terms": {
+    "title": "条款和条件",
+    "intro": "本条款和条件规定了对Kings Bank及其数字服务的访问和使用。使用本平台即表示您同意遵守这些条款。",
+    "useOfServicesTitle": "服务使用",
+    "useOfServicesText": "Kings Bank提供数字金融工具用于账户管理、存款和交易跟踪。服务仅限合法使用。滥用可能导致账户暂停或终止。",
+    "accountResponsibilityTitle": "账户责任",
+    "accountResponsibilityText": "您负责维护登录凭证的机密性及账户下发生的所有活动。",
+    "transactionsTitle": "交易",
+    "transactionsText": "交易可能需要验证、审查或批准。Kings Bank保留延迟或拒绝交易的权利，以维护平台安全和完整性。",
+    "serviceAvailabilityTitle": "服务可用性",
+    "serviceAvailabilityText": "服务按'按可用性提供'的基础提供。Kings Bank不保证不间断访问，并可随时修改或暂停服务。",
+    "liabilityTitle": "责任限制",
+    "liabilityText": "除适用法律另有要求外，Kings Bank不对因使用或无法使用平台而产生的间接或后果性损失负责。",
+    "updates": "这些条款可能会定期更新。继续使用平台即表示接受更新条款。"
+  },
+  "security": {
+    "title": "Kings Bank安全",
+    "intro": "保护您的数据和资金是我们的最高优先级。Kings Bank采用强大的保护措施、严格的访问控制和透明的安全实践。",
+    "dataProtectionTitle": "数据保护",
+    "dataProtectionText": "所有敏感信息使用行业标准加密保护。用户数据访问受到严格控制，仅限于授权系统。",
+    "accountMonitoringTitle": "账户监控",
+    "accountMonitoringText": "账户活动持续监控异常行为。交易可手动审查以防止未经授权的访问或滥用。",
+    "secureInfraTitle": "安全基础设施",
+    "secureInfraText": "Kings Bank运行在安全的服务器基础设施上，定期更新、监控和系统级保护。",
+    "controlledTxTitle": "受控交易",
+    "controlledTxText": "某些操作可能需要额外验证或批准。这确保交易是有意且适当授权的。",
+    "commitmentTitle": "我们的承诺",
+    "commitmentText": "Kings Bank的安全实践持续审查和改进。虽然没有数字平台能保证绝对保护，但我们致力于为用户维护安全可靠的环境。",
+    "userResponsibility": "鼓励用户保护登录凭证并立即报告任何可疑活动。",
+    "allRights": "版权所有。"
+  },
+  "footer": {
+    "rights": "版权所有。",
+    "security": "安全",
+    "terms": "条款和条件",
+    "privacy": "隐私政策",
+    "home": "首页"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "login": "Anmelden",
+    "register": "Registrieren"
+  },
+  "landing": {
+    "title": "Sicheres Digitales Banking",
+    "subtitle": "Sofortige Einzahlungen. Echtzeit-Dashboard. Ihr Geld, rund um die Uhr gesichert.",
+    "cta": "Banking starten"
+  },
+  "features": {
+    "secure": {
+      "title": "Sicher",
+      "desc": "Banken-Grade Sicherheit mit manuellem Genehmigungsprozess."
+    },
+    "instant": {
+      "title": "Sofort",
+      "desc": "Einzahlungen werden sofort verarbeitet und innerhalb weniger Stunden genehmigt."
+    },
+    "transparent": {
+      "title": "Transparent",
+      "desc": "Das Echtzeit-Dashboard zeigt den Status jeder Transaktion."
+    }
+  },
+  "footer": {
+    "rights": "© {{year}} Kings Bank. Alle Rechte vorbehalten.",
+    "security": "Sicherheit",
+    "terms": "Allgemeine Geschäftsbedingungen",
+    "privacy": "Datenschutz",
+    "home": "Startseite"
+  },
+  "security": {
+    "title": "Sicherheit bei Kings Bank",
+    "intro": "Der Schutz Ihrer Daten und Gelder hat für uns höchste Priorität. Kings Bank ist mit starken Sicherheitsmaßnahmen, kontrollierten Zugriffsrechten und transparenten Sicherheitsrichtlinien aufgebaut.",
+    "dataProtectionTitle": "Datenschutz",
+    "dataProtectionText": "Alle sensiblen Informationen werden mit branchenüblichen Verschlüsselungsverfahren geschützt. Der Zugriff auf Benutzerdaten ist streng kontrolliert und nur autorisierten Systemen vorbehalten.",
+    "accountMonitoringTitle": "Kontenüberwachung",
+    "accountMonitoringText": "Die Kontenaktivität wird kontinuierlich auf ungewöhnliches Verhalten überwacht. Transaktionen können manuell überprüft werden, um unbefugten Zugriff oder Missbrauch zu verhindern.",
+    "secureInfraTitle": "Sichere Infrastruktur",
+    "secureInfraText": "Kings Bank arbeitet auf sicherer Server-Infrastruktur mit regelmäßigen Updates, Überwachung und systemweiten Schutzmechanismen.",
+    "controlledTxTitle": "Kontrollierte Transaktionen",
+    "controlledTxText": "Bestimmte Aktionen können zusätzliche Verifizierung oder Genehmigung erfordern. So wird sichergestellt, dass Transaktionen beabsichtigt und ordnungsgemäß autorisiert sind.",
+    "commitmentTitle": "Unser Versprechen",
+    "commitmentText": "Die Sicherheitsmaßnahmen bei Kings Bank werden kontinuierlich überprüft und verbessert. Auch wenn keine digitale Plattform absolute Sicherheit garantieren kann, sind wir verpflichtet, eine sichere und verlässliche Umgebung für unsere Nutzer bereitzustellen.",
+    "userResponsibility": "Nutzer werden dazu angehalten, ihre Zugangsdaten zu schützen und verdächtige Aktivitäten umgehend zu melden.",
+    "allRights": "Alle Rechte vorbehalten."
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "intro": "Diese Nutzungsbedingungen regeln den Zugriff auf und die Nutzung von Kings Bank und seinen digitalen Diensten. Durch die Nutzung dieser Plattform stimmen Sie der Einhaltung dieser Bedingungen zu.",
+    "useOfServicesTitle": "Nutzung der Dienste",
+    "useOfServicesText": "Kings Bank bietet digitale Finanztools für Kontoverwaltung, Einzahlungen und Transaktionsverfolgung. Die Dienste sind ausschließlich für rechtmäßige Nutzung vorgesehen. Missbrauch oder unbefugte Aktivitäten können zur Kontosperrung oder -kündigung führen.",
+    "accountResponsibilityTitle": "Kontoverantwortung",
+    "accountResponsibilityText": "Sie sind für die Vertraulichkeit Ihrer Anmeldedaten und für alle Aktivitäten, die unter Ihrem Konto durchgeführt werden, verantwortlich.",
+    "transactionsTitle": "Transaktionen",
+    "transactionsText": "Transaktionen können einer Verifizierung, Überprüfung oder Genehmigung unterliegen. Kings Bank behält sich das Recht vor, Transaktionen bei Bedarf zu verzögern oder abzulehnen, um die Plattform-Sicherheit und -Integrität zu gewährleisten.",
+    "serviceAvailabilityTitle": "Dienstverfügbarkeit",
+    "serviceAvailabilityText": "Die Dienste werden 'wie verfügbar' bereitgestellt. Kings Bank garantiert keinen durchgehenden Zugriff und kann Dienste jederzeit ändern oder aussetzen.",
+    "liabilityTitle": "Haftungsbeschränkung",
+    "liabilityText": "Kings Bank haftet nicht für indirekte oder folgeschädliche Verluste aus der Nutzung oder Nichtnutzbarkeit der Plattform, soweit dies nicht durch geltendes Recht vorgeschrieben ist.",
+    "updates": "Diese Bedingungen können regelmäßig aktualisiert werden. Die fortgesetzte Nutzung der Plattform stellt die Annahme der aktualisierten Bedingungen dar."
+  },
+  "privacy": {
+    "title": "Datenschutzrichtlinie",
+    "intro": "Kings Bank respektiert Ihre Privatsphäre und verpflichtet sich, Ihre persönlichen Daten zu schützen. Diese Richtlinie erklärt, wie Daten gesammelt, verwendet und geschützt werden.",
+    "infoCollectTitle": "Welche Informationen wir sammeln",
+    "infoCollectText": "Wir können persönliche Daten wie Name, E-Mail-Adresse und Informationen zur Kontonutzung erfassen, wenn Sie unsere Dienste verwenden.",
+    "infoUseTitle": "Wie Informationen verwendet werden",
+    "infoUseText": "Informationen werden verwendet, um die Plattform zu betreiben, Konten zu verifizieren, Transaktionen zu verarbeiten, Dienste zu verbessern und die Sicherheit aufrechtzuerhalten.",
+    "dataProtectionTitle": "Datenschutz",
+    "dataProtectionText": "Wir wenden branchenübliche Schutzmaßnahmen an, um persönliche Daten vor unbefugtem Zugriff, Offenlegung oder Missbrauch zu schützen.",
+    "dataSharingTitle": "Datenweitergabe",
+    "dataSharingText": "Kings Bank verkauft keine personenbezogenen Daten. Informationen können nur weitergegeben werden, wenn dies für den Betrieb der Dienste, zur Einhaltung rechtlicher Verpflichtungen oder zum Schutz der Plattformintegrität erforderlich ist.",
+    "userResponsibilityTitle": "Ihre Verantwortung",
+    "userResponsibilityText": "Nutzer sind dafür verantwortlich, dass ihre Kontoinformationen korrekt sind und ihre Zugangsdaten vertraulich bleiben.",
+    "updates": "Diese Datenschutzrichtlinie kann von Zeit zu Zeit aktualisiert werden, um Änderungen in unseren Praktiken widerzuspiegeln."
+  }
+  
+
+}
+
+

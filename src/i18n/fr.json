@@ -1,0 +1,78 @@
+{
+  "nav": { 
+    "login": "Connexion", 
+    "register": "S'inscrire" 
+  },
+  "landing": {
+    "title": "Banque Numérique Sécurisée",
+    "subtitle": "Dépôts instantanés. Tableau de bord en temps réel. Votre argent, sécurisé 24h/24.",
+    "cta": "Commencer la banque"
+  },
+  "features": {
+    "secure": { 
+      "title": "Sécurisé", 
+      "desc": "Sécurité de niveau bancaire avec processus d'approbation manuelle." 
+    },
+    "instant": { 
+      "title": "Instantané", 
+      "desc": "Dépôts traités immédiatement, approuvés sous quelques heures." 
+    },
+    "transparent": { 
+      "title": "Transparent", 
+      "desc": "Tableau de bord en temps réel affiche le statut de chaque transaction." 
+    }
+  },
+  "privacy": {
+    "title": "Politique de Confidentialité",
+    "intro": "Kings Bank respecte votre vie privée et s'engage à protéger vos informations personnelles. Cette politique explique comment les données sont collectées, utilisées et protégées.",
+    "infoCollectTitle": "Informations que nous collectons",
+    "infoCollectText": "Nous pouvons collecter des données personnelles telles que nom, adresse e-mail et informations d'activité du compte lorsque vous utilisez nos services.",
+    "infoUseTitle": "Utilisation des informations",
+    "infoUseText": "Les informations sont utilisées pour exploiter la plateforme, vérifier les comptes, traiter les transactions, améliorer les services et maintenir la sécurité.",
+    "dataProtectionTitle": "Protection des données",
+    "dataProtectionText": "Nous appliquons des mesures de protection conformes aux normes de l'industrie pour protéger les données personnelles contre tout accès, divulgation ou utilisation non autorisée.",
+    "dataSharingTitle": "Partage des données",
+    "dataSharingText": "Kings Bank ne vend pas de données personnelles. Les informations ne sont partagées que lorsque cela est nécessaire pour exploiter les services, respecter les obligations légales ou protéger l'intégrité de la plateforme.",
+    "userResponsibilityTitle": "Vos responsabilités",
+    "userResponsibilityText": "Les utilisateurs sont responsables de la véracité de leurs informations de compte et de la protection de leurs identifiants de connexion.",
+    "updates": "Cette politique de confidentialité peut être mise à jour de temps à autre pour refléter les changements dans nos pratiques."
+  },
+  "terms": {
+    "title": "Conditions d'Utilisation",
+    "intro": "Ces conditions d'utilisation régissent l'accès et l'utilisation de Kings Bank et de ses services numériques. En utilisant cette plateforme, vous acceptez de respecter ces conditions.",
+    "useOfServicesTitle": "Utilisation des services",
+    "useOfServicesText": "Kings Bank fournit des outils financiers numériques pour la gestion de compte, les dépôts et le suivi des transactions. Les services sont destinés à un usage légal uniquement. Tout abus peut entraîner la suspension ou la fermeture du compte.",
+    "accountResponsibilityTitle": "Responsabilité du compte",
+    "accountResponsibilityText": "Vous êtes responsable de la confidentialité de vos identifiants de connexion et de toutes les activités effectuées sous votre compte.",
+    "transactionsTitle": "Transactions",
+    "transactionsText": "Les transactions peuvent faire l'objet d'une vérification, d'un examen ou d'une approbation. Kings Bank se réserve le droit de retarder ou de refuser les transactions nécessaires pour maintenir la sécurité et l'intégrité de la plateforme.",
+    "serviceAvailabilityTitle": "Disponibilité du service",
+    "serviceAvailabilityText": "Les services sont fournis 'tel quel disponible'. Kings Bank ne garantit pas un accès ininterrompu et peut modifier ou suspendre les services à tout moment.",
+    "liabilityTitle": "Limitation de responsabilité",
+    "liabilityText": "Kings Bank n'est pas responsable des pertes indirectes ou consécutives résultant de l'utilisation ou de l'impossibilité d'utiliser la plateforme, sauf disposition contraire de la loi applicable.",
+    "updates": "Ces conditions peuvent être mises à jour périodiquement. L'utilisation continue de la plateforme constitue l'acceptation des conditions mises à jour."
+  },
+  "security": {
+    "title": "Sécurité chez Kings Bank",
+    "intro": "Protéger vos données et vos fonds est notre priorité absolue. Kings Bank est construit avec des garde-fous solides, des contrôles d'accès rigoureux et des pratiques de sécurité transparentes.",
+    "dataProtectionTitle": "Protection des données",
+    "dataProtectionText": "Toutes les informations sensibles sont protégées par un chiffrement conforme aux normes de l'industrie. L'accès aux données des utilisateurs est strictement contrôlé et limité aux systèmes autorisés uniquement.",
+    "accountMonitoringTitle": "Surveillance des comptes",
+    "accountMonitoringText": "L'activité des comptes est continuellement surveillée pour détecter tout comportement inhabituel. Les transactions peuvent être examinées manuellement pour prévenir tout accès ou utilisation non autorisée.",
+    "secureInfraTitle": "Infrastructure sécurisée",
+    "secureInfraText": "Kings Bank fonctionne sur une infrastructure serveur sécurisée avec des mises à jour régulières, une surveillance et des protections au niveau système.",
+    "controlledTxTitle": "Transactions contrôlées",
+    "controlledTxText": "Certaines actions peuvent nécessiter une vérification ou une approbation supplémentaire. Cela garantit que les transactions sont intentionnelles et dûment autorisées.",
+    "commitmentTitle": "Notre engagement",
+    "commitmentText": "Les pratiques de sécurité chez Kings Bank sont continuellement examinées et améliorées. Bien qu'aucune plateforme numérique ne puisse garantir une protection absolue, nous nous engageons à maintenir un environnement sécurisé et fiable pour nos utilisateurs.",
+    "userResponsibility": "Les utilisateurs sont invités à protéger leurs identifiants de connexion et à signaler immédiatement toute activité suspecte.",
+    "allRights": "Tous droits réservés."
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "security": "Sécurité",
+    "terms": "Conditions d'utilisation",
+    "privacy": "Politique de confidentialité",
+    "home": "Accueil"
+  }
+}
